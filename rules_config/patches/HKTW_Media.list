@@ -1,0 +1,29 @@
+# 港台番剧与地区流媒体补充规则（巴哈姆特动画疯、BiliIntl、Viu、KKTV、MyTVSuper 等）
+HOST-SUFFIX,bahamut.com.tw
+HOST-SUFFIX,gamer.com.tw
+HOST,gamer-cds.cdn.hinet.net
+HOST,gamer2-cds.cdn.hinet.net
+HOST-SUFFIX,bilibili.tv
+HOST-SUFFIX,bstarstatic.com
+HOST-SUFFIX,viu.com
+HOST-SUFFIX,viu.tv
+HOST-SUFFIX,viu.now.com
+HOST-SUFFIX,kktv.me
+HOST-SUFFIX,kktv.com.tw
+HOST-SUFFIX,linetv.tw
+HOST-SUFFIX,friday.tw
+HOST-SUFFIX,hamivideo.hinet.net
+HOST-SUFFIX,mytvsuper.com
+HOST-SUFFIX,tvb.com
+HOST-SUFFIX,litv.tv
+HOST-SUFFIX,ofiii.com
+HOST-KEYWORD,cn-hk-eq-bcache-
+
+# 如需让国内版 Bilibili 客户端默认走港澳台节点解锁港澳台番剧，可取消以下注释：
+# HOST,api.biliapi.com
+# HOST,api.biliapi.net
+# HOST,api.bilibili.com
+# HOST,app.biliapi.com
+# HOST,app.biliapi.net
+# HOST,app.bilibili.com
+# HOST,grpc.biliapi.net

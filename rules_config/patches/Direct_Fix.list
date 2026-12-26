@@ -1,0 +1,39 @@
+# 直连修正规则（最高优先级直连，防止国内域名、国内 IP 检测及国服游戏 CDN 被误代理）
+
+# 阿里云与常用软件站
+HOST-SUFFIX,aliyun.com
+HOST-SUFFIX,aliyuncs.com
+HOST-SUFFIX,alibaba-inc.com
+HOST-SUFFIX,423down.com
+
+# 国内直连出口 IP 查询与测速（必须走直连才能准确查看国内 IP）
+HOST-SUFFIX,ip138.com
+HOST-SUFFIX,ipip.net
+HOST-SUFFIX,cip.cc
+HOST-SUFFIX,myip.la
+HOST-SUFFIX,ip.tool.lu
+HOST-SUFFIX,speedtest.cn
+
+# 国内字节/百度/腾讯常见静态 CDN 防误判
+HOST-SUFFIX,pstatp.com
+HOST-SUFFIX,byteimg.com
+HOST-SUFFIX,bdstatic.com
+HOST-SUFFIX,gtimg.cn
+
+# Google 国内可用域名
+HOST-SUFFIX,googleapis.cn
+HOST-SUFFIX,googletraveladservices-cn.com
+
+# Steam 国服（蒸汽平台）与国内下载加速 CDN
+HOST-SUFFIX,steamchina.com
+HOST-SUFFIX,wmsj.cn
+HOST-SUFFIX,wmsjsteam.com
+HOST-SUFFIX,dl.steam.clngaa.com
+HOST-SUFFIX,dl.steam.ksyna.com
+HOST-SUFFIX,st.dl.bscstorage.net
+HOST-SUFFIX,st.dl.eccdnx.com
+HOST-SUFFIX,st.dl.pinyuncloud.com
+HOST-SUFFIX,steampipe.steamcontent.tnkjmec.com
+HOST-SUFFIX,steampowered.com.8686c.com
+HOST-SUFFIX,steamstatic.com.8686c.com
+HOST-SUFFIX,lancache.steamcontent.com

@@ -1,0 +1,283 @@
+{
+  "description": "Declarative upstream sources and cleaning rules for Quantumult X self-hosted filter_remote lists.",
+  "categories": [
+    {
+      "name": "Lan",
+      "output": "Lan.list",
+      "description": "局域网、路由器管理后台及私有保留地址直连规则",
+      "policy_hint": "direct",
+      "min_rules": 40,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Lan.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list", "optional": false }
+      ],
+      "patch": "patches/Lan.list"
+    },
+    {
+      "name": "Direct_Fix",
+      "output": "Direct_Fix.list",
+      "description": "最高优先级直连修正（防误代理国内域名、国内 IP 查询及 Steam 国服/国内下载源）",
+      "policy_hint": "🏠 国内直连",
+      "min_rules": 15,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.list", "optional": true }
+      ],
+      "patch": "patches/Direct_Fix.list",
+      "exclude_exact_domains": ["steamusercontent.com"]
+    },
+    {
+      "name": "AdReject",
+      "output": "AdReject.list",
+      "description": "轻量低误杀移动端广告 SDK 与追踪域名拦截规则（基于秋风 AWAvenue + ACL4SSR BanAD）",
+      "policy_hint": "reject",
+      "min_rules": 1000,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-QuantumultX.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list", "optional": true }
+      ],
+      "dedup_against": ["Lan", "Direct_Fix"]
+    },
+    {
+      "name": "Express",
+      "output": "Express.list",
+      "description": "Apple / Windows / IDE / 浏览器大流量软件更新国内 CDN 直连规则",
+      "policy_hint": "🏠 国内直连",
+      "min_rules": 25,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-update.list", "optional": true }
+      ],
+      "patch": "patches/Express.list"
+    },
+    {
+      "name": "AI",
+      "output": "AI.list",
+      "description": "海外 AI 大模型与 AI 编程工具分流规则（已剔除 Google 通用搜索/邮箱与国内大模型污染）",
+      "policy_hint": "🤖 AI",
+      "min_rules": 60,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/AI.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/OpenAI.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list", "optional": true }
+      ],
+      "patch": "patches/AI.list",
+      "exclude_exact_domains": [
+        "google.com", "google.com.hk", "google.co.jp", "google.co.uk",
+        "googleapis.com", "gstatic.com", "ggpht.com", "googleusercontent.com",
+        "googlesyndication.com", "googleadservices.com", "google-analytics.com",
+        "googleplay.com", "play.google.com", "play.googleapis.com", "android.com",
+        "gmail.com", "googlemail.com", "mail.google.com", "cloud.google.com",
+        "microsoft.com", "bing.com", "www.bing.com", "apple.com", "github.com", "api.github.com",
+        "cloudflare.com", "static.cloudflareinsights.com", "browser-intake-datadoghq.com",
+        "stripe.com", "auth0.com", "sentry.io", "segment.io", "intercom.io",
+        "intercomcdn.com", "launchdarkly.com", "algolia.net", "identrust.com",
+        "observeit.net", "featuregates.org", "livekit.cloud", "amazonaws.com"
+      ],
+      "exclude_suffixes": [
+        "googleapis.cn", "gstatic.cn", "deepseek.com", "moonshot.cn",
+        "kimi.com", "doubao.com", "zhipuai.cn", "bigmodel.cn",
+        "aliyun.com", "aliyuncs.com", "baidu.com", "baidubce.com", "minimaxi.com"
+      ],
+      "dedup_against": ["Lan", "Direct_Fix"]
+    },
+    {
+      "name": "Telegram",
+      "output": "Telegram.list",
+      "description": "Telegram 域名与数据中心 IP 段分流规则",
+      "policy_hint": "🌍 全球加速",
+      "min_rules": 20,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Telegram.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/telegramcidr.txt", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list", "optional": false }
+      ]
+    },
+    {
+      "name": "Fix_Region",
+      "output": "Fix_Region.list",
+      "description": "TikTok 等严格锁区服务分流规则（默认指定美国等解锁节点）",
+      "policy_hint": "🇺🇸 美国节点",
+      "min_rules": 10,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/TikTok.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list", "optional": false }
+      ],
+      "patch": "patches/Fix_Region.list",
+      "exclude_exact_domains": ["cocacola.co.jp"],
+      "exclude_suffixes": [
+        "cn", "bytedance.com", "bytedance.net",
+        "douyin.com", "douyincdn.com", "douyinpic.com", "douyinvod.com",
+        "pstatp.com", "byteimg.com", "snssdk.com", "amemv.com",
+        "toutiao.com", "feishu.cn", "volces.com", "zijieapi.com",
+        "glados.vip", "glados.work"
+      ]
+    },
+    {
+      "name": "HKTW_Media",
+      "output": "HKTW_Media.list",
+      "description": "港台番剧与港澳台流媒体分流规则（巴哈姆特动画疯、BiliIntl、Viu、KKTV、MyTVSuper 等）",
+      "policy_hint": "📺 港台番剧",
+      "min_rules": 15,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Bahamut.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kktv.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/mytvsuper.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/viu.list", "optional": true }
+      ],
+      "patch": "patches/HKTW_Media.list",
+      "exclude_suffixes": ["bilibili.com", "bilivideo.com", "hdslb.com", "biliapi.com", "biliapi.net"]
+    },
+    {
+      "name": "Disney",
+      "output": "Disney.list",
+      "description": "Disney+ 流媒体分流规则",
+      "policy_hint": "🎞️ 国际媒体",
+      "min_rules": 20,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Disney.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.list", "optional": false }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "output": "Netflix.list",
+      "description": "Netflix 流媒体与测速分流规则",
+      "policy_hint": "🎞️ 国际媒体",
+      "min_rules": 20,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Netflix.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list", "optional": false }
+      ]
+    },
+    {
+      "name": "VideoStreaming",
+      "output": "VideoStreaming.list",
+      "description": "YouTube / Spotify / Twitch / HBO 等国际流媒体综合分流规则",
+      "policy_hint": "🎞️ 国际媒体",
+      "min_rules": 80,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/YouTube.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Spotify.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.list", "optional": true }
+      ],
+      "patch": "patches/VideoStreaming.list",
+      "exclude_suffixes": ["pstatp.com", "ggpht.cn", "douyin.com", "snssdk.com"],
+      "dedup_against": ["Direct_Fix", "HKTW_Media", "Disney", "Netflix"]
+    },
+    {
+      "name": "Apple",
+      "output": "Apple.list",
+      "description": "Apple 与 iCloud 服务分流规则（已排除前置 Express 软件更新直连域名）",
+      "policy_hint": "🍎 苹果服务",
+      "min_rules": 100,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Apple.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt", "optional": false },
+        { "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt", "optional": false }
+      ],
+      "dedup_against": ["Direct_Fix", "Express"]
+    },
+    {
+      "name": "Microsoft",
+      "output": "Microsoft.list",
+      "description": "Microsoft 服务分流规则（已剥离 GitHub、Copilot AI 与 Windows Update 更新直连域名）",
+      "policy_hint": "🪟 Microsoft",
+      "min_rules": 50,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Microsoft.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list", "optional": false }
+      ],
+      "exclude_suffixes": [
+        "github.com", "github.io", "githubusercontent.com", "githubassets.com",
+        "ghcr.io", "github.dev", "npmjs.com", "npmjs.org", "yarnpkg.com"
+      ],
+      "dedup_against": ["Direct_Fix", "Express", "AI"]
+    },
+    {
+      "name": "Steam",
+      "output": "Steam.list",
+      "description": "Steam / Epic 国际游戏商店与社区分流规则（已剥离蒸汽平台与国内下载 CDN）",
+      "policy_hint": "🌍 全球加速",
+      "min_rules": 20,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Steam.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Epic.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/epicgames.list", "optional": true }
+      ],
+      "patch": "patches/Steam.list",
+      "exclude_suffixes": [
+        "steamchina.com", "wmsj.cn", "wmsjsteam.com", "clngaa.com",
+        "ksyna.com", "bscstorage.net", "eccdnx.com", "pinyuncloud.com",
+        "tnkjmec.com", "8686c.com", "lancache.steamcontent.com"
+      ],
+      "dedup_against": ["Direct_Fix"]
+    },
+    {
+      "name": "Developer",
+      "output": "Developer.list",
+      "description": "GitHub / Docker / 包管理器 / 云原生与开发者协作平台分流规则",
+      "policy_hint": "🌍 全球加速",
+      "min_rules": 50,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Github.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/docker.list", "optional": true }
+      ],
+      "patch": "patches/Developer.list",
+      "dedup_against": ["Direct_Fix", "AI"]
+    },
+    {
+      "name": "Default_Proxy",
+      "output": "Default_Proxy.list",
+      "description": "GFW 常见被墙海外网站、Google 通用服务与跨国工具兜底代理规则",
+      "policy_hint": "🌍 全球加速",
+      "min_rules": 500,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ProxyGFW.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/Google.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list", "optional": false }
+      ],
+      "patch": "patches/Default_Proxy.list",
+      "exclude_exact_domains": [
+        "akamaized.net", "akamaihd.net", "akamai.net", "akamaitechnologies.com",
+        "akam.net", "edgekey.net", "cloudfront.net", "fastly.net", "fastlylb.net",
+        "cloudflare.com", "blob.core.windows.net", "vo.msecnd.net", "jsdelivr.net"
+      ],
+      "exclude_suffixes": [
+        "cn", "ip138.com", "ipip.net", "cip.cc", "myip.la", "ip.tool.lu",
+        "pstatp.com", "byteimg.com", "bdstatic.com", "aliyun.com", "aliyuncs.com",
+        "alibaba-inc.com", "qq.com", "baidu.com", "taobao.com", "tmall.com",
+        "jd.com", "bilibili.com", "hdslb.com", "163.com", "126.com", "zhihu.com",
+        "douyin.com", "weibo.com"
+      ],
+      "dedup_against_prior": true
+    },
+    {
+      "name": "ChinaMax",
+      "output": "ChinaMax.list",
+      "description": "精简高效版中国大陆主流域名与全量聚合 IP 段直连规则（兼顾高命中率与 iOS Quantumult X 低内存占用）",
+      "policy_hint": "🏠 国内直连",
+      "min_rules": 5000,
+      "upstreams": [
+        { "url": "https://raw.githubusercontent.com/Repcz/Tool/X/QuantumultX/Rules/ChinaDomain.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list", "optional": false },
+        { "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list", "optional": true },
+        { "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt", "optional": false }
+      ],
+      "patch": "patches/ChinaMax.list",
+      "dedup_against_prior": true
+    }
+  ]
+}

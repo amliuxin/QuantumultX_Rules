@@ -1,0 +1,87 @@
+# 主流海外 AI 平台与 AI 编程助手补充规则
+
+# OpenAI / ChatGPT / Sora
+HOST-SUFFIX,openai.com
+HOST-SUFFIX,chatgpt.com
+HOST-SUFFIX,sora.com
+HOST-SUFFIX,oaistatic.com
+HOST-SUFFIX,oaiusercontent.com
+HOST-SUFFIX,ai.com
+HOST,chat.openai.com.cdn.cloudflare.net
+HOST,openai-api.arkoselabs.com
+
+# Anthropic / Claude
+HOST-SUFFIX,anthropic.com
+HOST-SUFFIX,claude.ai
+HOST-SUFFIX,claude.com
+HOST-SUFFIX,claudeusercontent.com
+
+# Google Gemini / AI Studio / NotebookLM / DeepMind
+HOST,aistudio.google.com
+HOST,generativelanguage.googleapis.com
+HOST,aiplatform.googleapis.com
+HOST,makersuite.google.com
+HOST,jules.google.com
+HOST-SUFFIX,gemini.google.com
+HOST-SUFFIX,gemini.google
+HOST-SUFFIX,notebooklm.google.com
+HOST-SUFFIX,notebooklm.google
+HOST-SUFFIX,ai.google.dev
+HOST-SUFFIX,ai.google
+HOST-SUFFIX,deepmind.com
+HOST-SUFFIX,deepmind.google
+HOST-SUFFIX,labs.google
+HOST-SUFFIX,opal.google
+
+# xAI / Grok
+HOST-SUFFIX,x.ai
+HOST-SUFFIX,grok.com
+
+# AI Coding & Agents (Cursor / Windsurf / Devin / v0 / Bolt / Lovable / Copilot)
+HOST-SUFFIX,cursor.com
+HOST-SUFFIX,cursor.sh
+HOST-SUFFIX,cursorapi.com
+HOST-SUFFIX,cursor-cdn.com
+HOST-SUFFIX,windsurf.com
+HOST-SUFFIX,codeium.com
+HOST-SUFFIX,exafunction.com
+HOST-SUFFIX,devin.ai
+HOST-SUFFIX,cognition.ai
+HOST-SUFFIX,augmentcode.com
+HOST-SUFFIX,v0.dev
+HOST-SUFFIX,v0.app
+HOST-SUFFIX,bolt.new
+HOST-SUFFIX,lovable.dev
+HOST-SUFFIX,lovable.app
+HOST,copilot.microsoft.com
+HOST-SUFFIX,copilot.github.com
+
+# AI Aggregators / Search / Multimodal (Perplexity / OpenRouter / Poe / Suno / ElevenLabs)
+HOST-SUFFIX,openrouter.ai
+HOST-SUFFIX,perplexity.ai
+HOST-SUFFIX,pplx.ai
+HOST-SUFFIX,mistral.ai
+HOST-SUFFIX,poe.com
+HOST-SUFFIX,character.ai
+HOST-SUFFIX,huggingface.co
+HOST-SUFFIX,hf.co
+HOST-SUFFIX,cohere.com
+HOST-SUFFIX,cohere.ai
+HOST-SUFFIX,groq.com
+HOST-SUFFIX,together.ai
+HOST-SUFFIX,fireworks.ai
+HOST-SUFFIX,cerebras.ai
+HOST-SUFFIX,replicate.com
+HOST-SUFFIX,stability.ai
+HOST-SUFFIX,midjourney.com
+HOST-SUFFIX,elevenlabs.io
+HOST-SUFFIX,suno.com
+HOST-SUFFIX,suno.ai
+HOST-SUFFIX,udio.com
+HOST-SUFFIX,runwayml.com
+HOST-SUFFIX,lumalabs.ai
+HOST-SUFFIX,pika.art
+HOST-SUFFIX,heygen.com
+HOST-SUFFIX,dify.ai
+HOST-SUFFIX,manus.im
+HOST-SUFFIX,genspark.ai

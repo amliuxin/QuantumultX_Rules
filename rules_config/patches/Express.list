@@ -1,0 +1,41 @@
+# 大流量系统/软件更新直连规则（节省代理流量并跑满国内 CDN 带宽）
+# 注意：需排在 Apple.list 与 Microsoft.list 之前才会生效
+
+# Microsoft / Windows Update / VS Code 下载 CDN
+HOST-SUFFIX,download.microsoft.com
+HOST-SUFFIX,windowsupdate.com
+HOST-SUFFIX,update.microsoft.com
+HOST-SUFFIX,wustat.windows.com
+HOST-SUFFIX,ntservicepack.microsoft.com
+HOST-SUFFIX,dl.delivery.mp.microsoft.com
+HOST-SUFFIX,emdl.ws.microsoft.com
+HOST-SUFFIX,msftconnecttest.com
+HOST-SUFFIX,msftncsi.com
+HOST-SUFFIX,update.code.visualstudio.com
+HOST-SUFFIX,vscode.download.prss.microsoft.com
+
+# Apple 系统与应用商店大文件下载 CDN
+HOST-SUFFIX,swcdn.apple.com
+HOST-SUFFIX,swdist.apple.com
+HOST-SUFFIX,swdownload.apple.com
+HOST-SUFFIX,updates.cdn-apple.com
+HOST-SUFFIX,updates-http.cdn-apple.com
+HOST-SUFFIX,appldnld.apple.com
+HOST-SUFFIX,iosapps.itunes.apple.com
+HOST-SUFFIX,osxapps.itunes.apple.com
+HOST-SUFFIX,gdmf.apple.com
+HOST-SUFFIX,mesu.apple.com
+HOST-SUFFIX,osrecovery.apple.com
+
+# JetBrains / Google Chrome / Adobe / Mozilla 国内直连更新源
+HOST-SUFFIX,download.jetbrains.com
+HOST-SUFFIX,plugins.jetbrains.com
+HOST,dl.google.com
+HOST,dl.l.google.com
+HOST,update.googleapis.com
+HOST-SUFFIX,ccmdl.adobe.com
+HOST-SUFFIX,ccmdls.adobe.com
+HOST-SUFFIX,ardownload.adobe.com
+HOST-SUFFIX,armdl.adobe.com
+HOST-SUFFIX,download.mozilla.org
+HOST-SUFFIX,archive.mozilla.org

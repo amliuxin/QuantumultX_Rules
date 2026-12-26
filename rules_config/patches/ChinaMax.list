@@ -1,0 +1,7 @@
+# 中国大陆专属顶级域名后缀，配合构建脚本后缀树压缩可大幅精简冗余子域名
+HOST-SUFFIX,cn
+HOST-SUFFIX,xin
+HOST-SUFFIX,wang
+HOST-SUFFIX,xn--fiqs8s
+HOST-SUFFIX,xn--55qx5d
+HOST-SUFFIX,xn--io0a7i

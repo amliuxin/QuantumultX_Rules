@@ -1,0 +1,15 @@
+# 锁区服务强制美国节点补充规则（如 TikTok 海外版等）
+HOST-SUFFIX,tiktok.com
+HOST-SUFFIX,tiktokv.com
+HOST-SUFFIX,tiktokv.us
+HOST-SUFFIX,tiktokv.eu
+HOST-SUFFIX,tiktokcdn.com
+HOST-SUFFIX,tiktokcdn-us.com
+HOST-SUFFIX,tiktokcdn-eu.com
+HOST-SUFFIX,tik-tokapi.com
+HOST-SUFFIX,ttwstatic.com
+HOST-SUFFIX,byteoversea.com
+HOST-SUFFIX,ibytedtos.com
+HOST-SUFFIX,muscdn.com
+HOST-SUFFIX,musical.ly
+HOST-KEYWORD,tiktokcdn-
