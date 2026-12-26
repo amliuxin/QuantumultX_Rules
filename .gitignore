@@ -2,9 +2,12 @@
 .history
 .qoder
 .claude
+.cache
 local_data
 docs
 
 __pycache__
 *.yml
+!.github/workflows/*.yml
+!.github/workflows/*.yaml
 *Subscription.conf
