@@ -1,7 +1,44 @@
-# 直连修正规则
-# 防止部分国内域名被错误代理
+# NAME: Direct_Fix
+# DESCRIPTION: 最高优先级直连修正（防误代理国内域名、国内 IP 查询及 Steam 国服/国内下载源）
+# POLICY: 🏠 国内直连
+# UPDATED: 2026-12-26
+# SOURCES: local:Direct_Fix.list, ACL4SSR/ACL4SSR:SteamCN.list, MetaCubeX/meta-rules-dat:steam@cn.list
+# HOST: 2
+# HOST-SUFFIX: 33
+# TOTAL: 35
 
-HOST-SUFFIX,aliyuncs.com,DIRECT
-HOST-SUFFIX,423down.com,DIRECT
-HOST-SUFFIX,aliyun.com,DIRECT
-HOST-SUFFIX,alibaba-inc.com,DIRECT
+HOST,lv.queniujq.cn
+HOST,xz.pphimalayanrt.com
+HOST-SUFFIX,423down.com
+HOST-SUFFIX,alibaba-inc.com
+HOST-SUFFIX,aliyun.com
+HOST-SUFFIX,aliyuncs.com
+HOST-SUFFIX,bdstatic.com
+HOST-SUFFIX,byteimg.com
+HOST-SUFFIX,cip.cc
+HOST-SUFFIX,client-update.queniuqe.com
+HOST-SUFFIX,cm.steampowered.com
+HOST-SUFFIX,csgo.com.cn
+HOST-SUFFIX,dl.steam.clngaa.com
+HOST-SUFFIX,dl.steam.ksyna.com
+HOST-SUFFIX,dota2.com.cn
+HOST-SUFFIX,googleapis.cn
+HOST-SUFFIX,googletraveladservices-cn.com
+HOST-SUFFIX,gstore.val.manlaxy.com
+HOST-SUFFIX,gtimg.cn
+HOST-SUFFIX,ip.tool.lu
+HOST-SUFFIX,ip138.com
+HOST-SUFFIX,ipip.net
+HOST-SUFFIX,myip.la
+HOST-SUFFIX,pstatp.com
+HOST-SUFFIX,speedtest.cn
+HOST-SUFFIX,st.dl.bscstorage.net
+HOST-SUFFIX,st.dl.eccdnx.com
+HOST-SUFFIX,st.dl.pinyuncloud.com
+HOST-SUFFIX,steamchina.com
+HOST-SUFFIX,steamcontent.com
+HOST-SUFFIX,steampipe.steamcontent.tnkjmec.com
+HOST-SUFFIX,steampowered.com.8686c.com
+HOST-SUFFIX,steamstatic.com.8686c.com
+HOST-SUFFIX,wmsj.cn
+HOST-SUFFIX,wmsjsteam.com

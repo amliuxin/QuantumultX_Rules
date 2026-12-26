@@ -1,16 +1,101 @@
-﻿# NAME: Fix_Region
-# SOURCE: glados/Fix_Region.list
-# MERGED: 2026-04-18
-# TOTAL: 11
+# NAME: Fix_Region
+# DESCRIPTION: TikTok 等严格锁区服务分流规则（默认指定美国等解锁节点）
+# POLICY: 🇺🇸 美国节点
+# UPDATED: 2026-12-26
+# SOURCES: local:Fix_Region.list, Repcz/Tool:TikTok.list, MetaCubeX/meta-rules-dat:tiktok.list
+# HOST: 17
+# HOST-SUFFIX: 64
+# HOST-KEYWORD: 7
+# IP-ASN: 2
+# TOTAL: 90
 
-HOST-SUFFIX,tiktok.com
-HOST-SUFFIX,tiktokcdn.com
-HOST-SUFFIX,tiktokv.com
+HOST,api.snapkit.com
+HOST,courses.snapsolve.com
+HOST,engagements.appsflyer.com
+HOST,lf16-campaign.ttlstatic.com
+HOST,lf16-csp.oecstatic.com
+HOST,lf16-pkgcdn.pitaya-clientai.com
+HOST,lf16-scmcdn.oecstatic.com
+HOST,lf19-csp.oecstatic.com
+HOST,lf19-pkgcdn.pitaya-clientai.com
+HOST,lf19-scmcdn.oecstatic.com
+HOST,musically-alternate.app.link
+HOST,musically.app.link
+HOST,p16-tiktokcdn-com.akamaized.net
+HOST,roovza-launches.appsflyersdk.com
+HOST,roovza.inapps.appsflyersdk.com
+HOST,roovza.launches.appsflyersdk.com
+HOST,roovza.skadsdk.appsflyersdk.com
+HOST-SUFFIX,bytedapm.com
+HOST-SUFFIX,bytefcdn-oversea.com
+HOST-SUFFIX,bytefcdn-ttpeu.com
+HOST-SUFFIX,bytegecko-i18n.com
+HOST-SUFFIX,byteglb.com
+HOST-SUFFIX,byteicdn.com
+HOST-SUFFIX,byteigtm.com
+HOST-SUFFIX,byteintl.com
+HOST-SUFFIX,byteintl.net
 HOST-SUFFIX,byteoversea.com
+HOST-SUFFIX,byteoversea.net
+HOST-SUFFIX,bytetcdn.com
+HOST-SUFFIX,capcut.com
+HOST-SUFFIX,ibytedtos.com
+HOST-SUFFIX,ibyteimg.com
+HOST-SUFFIX,ipstatp.com
+HOST-SUFFIX,isnssdk.com
 HOST-SUFFIX,muscdn.com
 HOST-SUFFIX,musical.ly
+HOST-SUFFIX,sgpstatp.com
+HOST-SUFFIX,sgsnssdk.com
+HOST-SUFFIX,tik-tokapi.com
+HOST-SUFFIX,tiktok-minis.com
+HOST-SUFFIX,tiktok-row.net
+HOST-SUFFIX,tiktok-usts.net
+HOST-SUFFIX,tiktok.com
+HOST-SUFFIX,tiktok.in
+HOST-SUFFIX,tiktokcdn-eu.com
+HOST-SUFFIX,tiktokcdn-eu.net
+HOST-SUFFIX,tiktokcdn-in.com
 HOST-SUFFIX,tiktokcdn-us.com
-HOST-SUFFIX,ibytedtos.com
-HOST-KEYWORD,tiktok
-HOST-SUFFIX,glados.vip
-HOST-SUFFIX,glados.work
+HOST-SUFFIX,tiktokcdn-us.com.edgesuite.net
+HOST-SUFFIX,tiktokcdn.com
+HOST-SUFFIX,tiktokcdn.com.akamaized.net
+HOST-SUFFIX,tiktokcdn.com.edgesuite.net
+HOST-SUFFIX,tiktokd.net
+HOST-SUFFIX,tiktokd.org
+HOST-SUFFIX,tiktokeu-cdn.com
+HOST-SUFFIX,tiktokglobalshop.com
+HOST-SUFFIX,tiktokglobalshopv.com
+HOST-SUFFIX,tiktokminis.us
+HOST-SUFFIX,tiktokmusic.app
+HOST-SUFFIX,tiktokrow-cdn.com
+HOST-SUFFIX,tiktokshop.com
+HOST-SUFFIX,tiktokstaticb.com
+HOST-SUFFIX,tiktokv.com
+HOST-SUFFIX,tiktokv.com.edgekey.net
+HOST-SUFFIX,tiktokv.com.edgesuite.net
+HOST-SUFFIX,tiktokv.eu
+HOST-SUFFIX,tiktokv.us
+HOST-SUFFIX,tiktokvapp.com
+HOST-SUFFIX,tiktokw.eu
+HOST-SUFFIX,tiktokw.us
+HOST-SUFFIX,tlivecdn.com
+HOST-SUFFIX,tlivepush.com
+HOST-SUFFIX,ttadsmanager.com
+HOST-SUFFIX,ttapis.com
+HOST-SUFFIX,ttcdn-us.com
+HOST-SUFFIX,ttdns2.com
+HOST-SUFFIX,ttlivecdn.com
+HOST-SUFFIX,ttoversea.net
+HOST-SUFFIX,ttoverseaus.net
+HOST-SUFFIX,ttwstatic.com
+HOST-SUFFIX,tzvbfs.com
+HOST-KEYWORD,bytedance.map.
+HOST-KEYWORD,musical.ly.
+HOST-KEYWORD,tiktokcdn-
+HOST-KEYWORD,tiktokcdn.com.
+HOST-KEYWORD,tiktokv.com.
+HOST-KEYWORD,ttcdn-tos.
+HOST-KEYWORD,ttlivecdn.com.
+IP-ASN,11983
+IP-ASN,138699

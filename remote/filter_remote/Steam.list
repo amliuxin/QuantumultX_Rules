@@ -1,53 +1,86 @@
-﻿# NAME: Steam
-# SOURCE: glados/Steam.list
-# MERGED: 2026-04-18
-# TOTAL: 48
+# NAME: Steam
+# DESCRIPTION: Steam / Epic 国际游戏商店与社区分流规则（已剥离蒸汽平台与国内下载 CDN）
+# POLICY: 🌍 全球加速
+# UPDATED: 2026-12-26
+# SOURCES: local:Steam.list, Repcz/Tool:Steam.list, Repcz/Tool:Epic.list, MetaCubeX/meta-rules-dat:steam.list, MetaCubeX/meta-rules-dat:epicgames.list
+# HOST: 16
+# HOST-SUFFIX: 61
+# TOTAL: 77
 
-HOST-SUFFIX,store.steampowered.com
-HOST-SUFFIX,steampowered.com
-HOST-SUFFIX,steamgames.com
-HOST-SUFFIX,valvesoftware.com
-HOST-SUFFIX,s.team
-HOST-SUFFIX,steamcommunity.com
-HOST-SUFFIX,steamusercontent.com
-HOST-SUFFIX,steamstatic.com
-HOST-SUFFIX,steamcdn-a.akamaihd.net
-HOST-SUFFIX,cdn.cloudflare.steamstatic.com
-HOST-SUFFIX,cdn.akamai.steamstatic.com
-HOST-SUFFIX,steam-chat.com
-HOST-SUFFIX,steamcontent.com
-HOST-SUFFIX,steampipe.akamaized.net
-HOST-SUFFIX,lancache.steamcontent.com
-HOST-SUFFIX,edgecast.steamstatic.com
-HOST-SUFFIX,steambroadcast.akamaized.net
-HOST-SUFFIX,steamtv.cloud
-HOST-SUFFIX,api.steampowered.com
-HOST-SUFFIX,partner.steamgames.com
-HOST-SUFFIX,help.steampowered.com
-HOST-SUFFIX,support.steampowered.com
-HOST-SUFFIX,login.steampowered.com
-HOST-SUFFIX,checkout.steampowered.com
-HOST-SUFFIX,steamuserimages-a.akamaihd.net
-HOST-SUFFIX,steamvideo-a.akamaihd.net
-HOST-SUFFIX,steamcommunity-a.akamaihd.net
-HOST-SUFFIX,steamstore-a.akamaihd.net
-HOST-SUFFIX,media.steampowered.com
-HOST-SUFFIX,video.steampowered.com
-HOST-SUFFIX,workshop.steampowered.com
-HOST-SUFFIX,cloud.steampowered.com
-HOST-SUFFIX,steamcloud-us-west1.storage.googleapis.com
-HOST-SUFFIX,steamcloud-eu-west1.storage.googleapis.com
-HOST-SUFFIX,cache.steamcontent.com
-HOST-SUFFIX,content-origin.steampowered.com
-HOST-SUFFIX,valve.net
-HOST-SUFFIX,steamchina.com
-HOST-SUFFIX,csgo.wmsj.cn
-HOST-SUFFIX,wmsjsteam.com
+HOST,a4e8s8k3.map2.ssl.hwcdn.net
+HOST,f3b7q2p3.ssl.hwcdn.net
+HOST,steambroadcast.akamaized.net
+HOST,steamcdn-a.akamaihd.net
+HOST,steamcloudsweden.blob.core.windows.net
+HOST,steamcommunity-a.akamaihd.net
+HOST,steamcommunity-a.akamaihd.net.edgesuite.net
+HOST,steammobile.akamaized.net
+HOST,steampipe-kr.akamaized.net
+HOST,steampipe-partner.akamaized.net
+HOST,steampipe.akamaized.net
+HOST,steamstore-a.akamaihd.net
+HOST,steamugcquincy.blob.core.windows.net
+HOST,steamusercontent-a.akamaihd.net
+HOST,steamuserimages-a.akamaihd.net
+HOST,steamvideo-a.akamaihd.net
+HOST-SUFFIX,3lateral.com
+HOST-SUFFIX,artstation.com
+HOST-SUFFIX,artstationmedia.com
+HOST-SUFFIX,battlebreakers.com
+HOST-SUFFIX,capturingreality.com
+HOST-SUFFIX,cubicmotion.com
+HOST-SUFFIX,dota2.com
+HOST-SUFFIX,eac-cdn.com
+HOST-SUFFIX,easy.ac
+HOST-SUFFIX,easyanticheat.net
+HOST-SUFFIX,edge.steam-dns.top.comcast.net
+HOST-SUFFIX,egdownload.fastly-edge.com
 HOST-SUFFIX,epicgames.com
 HOST-SUFFIX,epicgames.dev
-HOST-SUFFIX,unrealengine.com
+HOST-SUFFIX,epicgamescdn.com
+HOST-SUFFIX,fab.com
+HOST-SUFFIX,fanatical.com
+HOST-SUFFIX,fortnite-vod.akamaized.net
 HOST-SUFFIX,fortnite.com
-HOST-KEYWORD,steamcdn
-HOST-KEYWORD,steamcontent
-HOST-KEYWORD,steampowered
-HOST-KEYWORD,steamcommunity
+HOST-SUFFIX,helpshift.com
+HOST-SUFFIX,humblebundle.com
+HOST-SUFFIX,hyprsense.com
+HOST-SUFFIX,paragon.com
+HOST-SUFFIX,playartifact.com
+HOST-SUFFIX,playparagon.com
+HOST-SUFFIX,quixel.com
+HOST-SUFFIX,quixel.se
+HOST-SUFFIX,radgametools.com
+HOST-SUFFIX,realityscan.com
+HOST-SUFFIX,roborecall.com
+HOST-SUFFIX,s.team
+HOST-SUFFIX,shadowcomplex.com
+HOST-SUFFIX,sketchfab.com
+HOST-SUFFIX,spyjinx.com
+HOST-SUFFIX,steam-api.com
+HOST-SUFFIX,steam-chat.com
+HOST-SUFFIX,steam.apac.qtlglb.com
+HOST-SUFFIX,steam.cdn.on.net
+HOST-SUFFIX,steam.cdn.orcon.net.nz
+HOST-SUFFIX,steam.cdn.slingshot.co.nz
+HOST-SUFFIX,steam.cdn.webra.ru
+HOST-SUFFIX,steam.eca.qtlglb.com
+HOST-SUFFIX,steam.naeu.qtlglb.com
+HOST-SUFFIX,steam.ru.qtlglb.com
+HOST-SUFFIX,steam.tv
+HOST-SUFFIX,steamcommunity.com
+HOST-SUFFIX,steamconnecttest.com
+HOST-SUFFIX,steamdeck.com
+HOST-SUFFIX,steamgames.com
+HOST-SUFFIX,steamos.cloud
+HOST-SUFFIX,steampowered.com
+HOST-SUFFIX,steamserver.net
+HOST-SUFFIX,steamstat.us
+HOST-SUFFIX,steamstatic.com
+HOST-SUFFIX,steamusercontent.com
+HOST-SUFFIX,twinmotion.com
+HOST-SUFFIX,underlords.com
+HOST-SUFFIX,unrealengine.com
+HOST-SUFFIX,unrealtournament.com
+HOST-SUFFIX,valve.net
+HOST-SUFFIX,valvesoftware.com

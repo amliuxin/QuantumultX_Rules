@@ -1,0 +1,38 @@
+# NAME: HKTW_Media
+# DESCRIPTION: 港台番剧与港澳台流媒体分流规则（巴哈姆特动画疯、BiliIntl、Viu、KKTV、MyTVSuper 等）
+# POLICY: 📺 港台番剧
+# UPDATED: 2026-12-26
+# SOURCES: local:HKTW_Media.list, Repcz/Tool:Bahamut.list, MetaCubeX/meta-rules-dat:bahamut.list, MetaCubeX/meta-rules-dat:biliintl.list, MetaCubeX/meta-rules-dat:kktv.list, MetaCubeX/meta-rules-dat:mytvsuper.list, MetaCubeX/meta-rules-dat:viu.list
+# HOST: 5
+# HOST-SUFFIX: 22
+# HOST-KEYWORD: 1
+# TOTAL: 28
+
+HOST,d1k2us671qcoau.cloudfront.net
+HOST,d2anahhhmp1ffz.cloudfront.net
+HOST,dfp6rglgjqszk.cloudfront.net
+HOST,gamer-cds.cdn.hinet.net
+HOST,gamer2-cds.cdn.hinet.net
+HOST-SUFFIX,bahamut.akamaized.net
+HOST-SUFFIX,bahamut.com.tw
+HOST-SUFFIX,bilibili.tv
+HOST-SUFFIX,biliintl.com
+HOST-SUFFIX,bstarstatic.com
+HOST-SUFFIX,friday.tw
+HOST-SUFFIX,gamer.com.tw
+HOST-SUFFIX,hamivideo.hinet.net
+HOST-SUFFIX,kktv.com.tw
+HOST-SUFFIX,kktv.me
+HOST-SUFFIX,linetv.tw
+HOST-SUFFIX,litv.tv
+HOST-SUFFIX,mytvsuper.com
+HOST-SUFFIX,ofiii.com
+HOST-SUFFIX,p-bstarstatic.akamaized.net
+HOST-SUFFIX,theater-kktv.cdn.hinet.net
+HOST-SUFFIX,tvb.com
+HOST-SUFFIX,upos-bstar-mirrorakam.akamaized.net
+HOST-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
+HOST-SUFFIX,viu.com
+HOST-SUFFIX,viu.now.com
+HOST-SUFFIX,viu.tv
+HOST-KEYWORD,cn-hk-eq-bcache-

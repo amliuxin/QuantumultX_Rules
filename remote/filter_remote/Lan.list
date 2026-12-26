@@ -1,14 +1,19 @@
 # NAME: Lan
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-04-14 02:28:00
-# SOURCE: blackmatrix7 Lan.list, pruned from glados/DIRECT.list
-# DEDUP: reduced to LAN/private/router/reverse-DNS rules on 2026-04-18
-# TOTAL: 157
+# DESCRIPTION: 局域网、路由器管理后台及私有保留地址直连规则
+# POLICY: direct
+# UPDATED: 2026-12-26
+# SOURCES: local:Lan.list, Repcz/Tool:Lan.list, MetaCubeX/meta-rules-dat:private.list, ACL4SSR/ACL4SSR:LocalAreaNetwork.list
+# HOST: 9
+# HOST-SUFFIX: 132
+# IP-CIDR: 14
+# IP6-CIDR: 4
+# TOTAL: 159
 
 HOST,asusrouter.com
 HOST,instant.arubanetworks.com
 HOST,local.adguard.org
+HOST,localhost.weixin.qq.com
+HOST,localhost.work.weixin.qq.com
 HOST,oasisauth.h3c.com
 HOST,router.asus.com
 HOST,setmeup.arubanetworks.com
@@ -106,19 +111,45 @@ HOST-SUFFIX,97.100.in-addr.arpa
 HOST-SUFFIX,98.100.in-addr.arpa
 HOST-SUFFIX,99.100.in-addr.arpa
 HOST-SUFFIX,a.e.f.ip6.arpa
+HOST-SUFFIX,acl4.ssr
 HOST-SUFFIX,b.e.f.ip6.arpa
+HOST-SUFFIX,corp
 HOST-SUFFIX,d.f.ip6.arpa
+HOST-SUFFIX,example
+HOST-SUFFIX,fritz.box
+HOST-SUFFIX,hiwifi.com
+HOST-SUFFIX,home
 HOST-SUFFIX,home.arpa
+HOST-SUFFIX,internal
+HOST-SUFFIX,intranet
+HOST-SUFFIX,invalid
+HOST-SUFFIX,kis.v2.scr.kaspersky-labs.com
+HOST-SUFFIX,lan
+HOST-SUFFIX,leike.cc
+HOST-SUFFIX,linksyssmartwifi.com
+HOST-SUFFIX,local
+HOST-SUFFIX,localdomain
+HOST-SUFFIX,localhost
+HOST-SUFFIX,localhost.ptlogin2.qq.com
+HOST-SUFFIX,localhost.sec.qq.com
+HOST-SUFFIX,miwifi.com
 HOST-SUFFIX,my.router
+HOST-SUFFIX,myqnapcloud.com
+HOST-SUFFIX,p.to
+HOST-SUFFIX,peiluyou.com
 HOST-SUFFIX,phicomm.me
 HOST-SUFFIX,plex.direct
+HOST-SUFFIX,private
 HOST-SUFFIX,router.ctc
 HOST-SUFFIX,routerlogin.com
+HOST-SUFFIX,routerlogin.net
+HOST-SUFFIX,synology.me
+HOST-SUFFIX,tendawifi.com
+HOST-SUFFIX,test
 HOST-SUFFIX,tplinkwifi.net
 HOST-SUFFIX,tplogin.cn
 HOST-SUFFIX,ts.net
 HOST-SUFFIX,wifi.cmcc
-HOST-SUFFIX,zte.home
 IP-CIDR,0.0.0.0/8
 IP-CIDR,10.0.0.0/8
 IP-CIDR,100.64.0.0/10
@@ -127,39 +158,13 @@ IP-CIDR,169.254.0.0/16
 IP-CIDR,172.16.0.0/12
 IP-CIDR,192.0.0.0/24
 IP-CIDR,192.0.2.0/24
-IP-CIDR,192.168.0.0/16
 IP-CIDR,192.88.99.0/24
+IP-CIDR,192.168.0.0/16
 IP-CIDR,198.18.0.0/15
 IP-CIDR,198.51.100.0/24
 IP-CIDR,203.0.113.0/24
 IP-CIDR,224.0.0.0/3
-IP6-CIDR,::/127
+IP6-CIDR,::1/128
 IP6-CIDR,fc00::/7
 IP6-CIDR,fe80::/10
 IP6-CIDR,ff00::/8
-HOST-SUFFIX,localhost
-HOST-SUFFIX,localhost.localdomain
-HOST-SUFFIX,local
-HOST-SUFFIX,.internal
-HOST-SUFFIX,.intranet
-HOST-SUFFIX,.corp
-HOST-SUFFIX,.private
-HOST-SUFFIX,router.asus.com
-HOST-SUFFIX,miwifi.com
-HOST-SUFFIX,fritz.box
-HOST-SUFFIX,myrouter.local
-HOST-SUFFIX,netgear.com
-HOST-SUFFIX,routerlogin.net
-HOST-SUFFIX,linksyssmartwifi.com
-HOST-SUFFIX,synology.me
-HOST-SUFFIX,myqnapcloud.com
-HOST-SUFFIX,.test
-HOST-SUFFIX,.example
-HOST-SUFFIX,.invalid
-HOST-SUFFIX,.localhost
-HOST-SUFFIX,.dev.local
-HOST-SUFFIX,.test.local
-HOST-SUFFIX,localdomain
-HOST-KEYWORD,.local
-HOST-KEYWORD,localhost
-GEOIP,private
